@@ -1,2 +1,3 @@
-Телеграм канал : t.me/kartohalauncher
+Телеграм канал -https://t.me/KartohaLauncher
+
 Релизы: https://github.com/kartohaGH/Kartoha-Launcher/releases
